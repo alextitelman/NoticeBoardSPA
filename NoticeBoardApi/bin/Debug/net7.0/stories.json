@@ -1,0 +1,50 @@
+[
+  {
+    "Id": 1,
+    "Title": "dfgdf",
+    "Message": "dfgdf",
+    "PostedBy": "dfgfd",
+    "PostedOn": "2025-11-18T09:49:17.0087749+02:00",
+    "ImageUrl": "fhgdfg"
+  },
+  {
+    "Id": 4,
+    "Title": "ghj",
+    "Message": "fgh",
+    "PostedBy": "fghgf",
+    "PostedOn": "2025-11-18T10:54:54.4522655+02:00",
+    "ImageUrl": "fghgfh"
+  },
+  {
+    "Id": 5,
+    "Title": "dfgdf",
+    "Message": "dfgdf",
+    "PostedBy": "dfgdf",
+    "PostedOn": "2025-11-18T10:58:55.1143919+02:00",
+    "ImageUrl": "dfgdf"
+  },
+  {
+    "Id": 6,
+    "Title": "dvs",
+    "Message": "dsgfds",
+    "PostedBy": "sdgdsgdsg",
+    "PostedOn": "2025-11-18T11:23:11.8672877+02:00",
+    "ImageUrl": "sdvds"
+  },
+  {
+    "Id": 7,
+    "Title": "sadfsde",
+    "Message": "sdfsdf",
+    "PostedBy": "sdfsdf",
+    "PostedOn": "2025-11-18T12:09:48.5188267+02:00",
+    "ImageUrl": "sdfsdaf"
+  },
+  {
+    "Id": 8,
+    "Title": "Story 10",
+    "Message": "test2",
+    "PostedBy": "tester",
+    "PostedOn": "2025-11-18T12:13:48.9820234+02:00",
+    "ImageUrl": "test1"
+  }
+]

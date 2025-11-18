@@ -1,0 +1,50 @@
+[
+  {
+    "Id": 1,
+    "Title": "dfgdf",
+    "Message": "dfgdf",
+    "PostedBy": "dfgfd",
+    "PostedOn": "2025-11-18T09:49:17.0087749+02:00",
+    "ImageUrl": "fhgdfg",
+    "Latitude": 0,
+    "Longitude": 0,
+    "Location": null,
+    "Address": null
+  },
+  {
+    "Id": 5,
+    "Title": "dfgdf",
+    "Message": "dfgdf",
+    "PostedBy": "dfgdf",
+    "PostedOn": "2025-11-18T10:58:55.1143919+02:00",
+    "ImageUrl": "dfgdf",
+    "Latitude": 0,
+    "Longitude": 0,
+    "Location": null,
+    "Address": null
+  },
+  {
+    "Id": 6,
+    "Title": "dvs",
+    "Message": "dsgfds",
+    "PostedBy": "sdgdsgdsg",
+    "PostedOn": "2025-11-18T11:23:11.8672877+02:00",
+    "ImageUrl": "sdvds",
+    "Latitude": 0,
+    "Longitude": 0,
+    "Location": null,
+    "Address": null
+  },
+  {
+    "Id": 8,
+    "Title": "Story 11",
+    "Message": "test2xdfsdf_fix sdfsdfs sdf hg jhjhg jhghj hjg dfsgdfs fdg dfsg sdfg dsfg dfsg dsfdzfvb zdsfgv sdzf dsf sfasd fsdaf dsaf dsaf dsaf dsaf dsaf sdaf daf sadf",
+    "PostedBy": "tester",
+    "PostedOn": "2025-11-18T13:24:36.3668131+02:00",
+    "ImageUrl": "test2",
+    "Latitude": 0,
+    "Longitude": 0,
+    "Location": null,
+    "Address": null
+  }
+]

@@ -1,0 +1,64 @@
+<!-- Top Banner -->
+<div class="top-banner">
+  <img src="https://i.insider.com/66562029239fda2da6cc3776?width=600&format=jpeg&auto=webp" alt="Banner Image">
+  <div class="top-banner-title-first-row">What's Good</div>
+  <div class="top-banner-title-second-row">in the hood!</div>
+  <div class="top-banner-right-text">
+    <div class="right-text-row">Read and share posts in your own neighborhood</div>
+    <div class="right-text-row">on a pinboard based on your location</div>
+  </div>
+</div>
+
+<div class="notice-board-container">
+
+  <!-- Search Section -->
+  <div class="search-container">
+    <input type="text" placeholder="Search stories..." [(ngModel)]="searchText" class="search-input">
+    <button class="btn search-btn" (click)="search()">Go</button>
+  </div>
+
+  <!-- Stories -->
+  <div class="stories-container">
+    <div class="story-card" *ngFor="let story of filteredStories">
+      <h3>{{ story.title }}</h3>
+      <img [src]="story.imageUrl" class="story-image">
+      <p>{{ story.message }}</p>
+      <small>Posted by {{ story.postedBy }} on {{ story.postedOn | date:'short' }}</small>
+      <div class="story-buttons">
+        <button class="btn btn-warning" (click)="editStory(story)">Edit</button>
+        <button class="btn btn-danger" (click)="deleteStory(story.id)">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <p *ngIf="filteredStories.length === 0" class="no-results">No stories found</p>
+
+  <!-- Bottom Form -->
+  <div class="story-form-container">
+    <div class="story-form">
+      <input type="text" placeholder="Title" [(ngModel)]="newStory.title" class="form-input">
+      <input type="text" placeholder="Image URL" [(ngModel)]="newStory.imageUrl" class="form-input-image">
+      <textarea type="text" placeholder="Message" [(ngModel)]="newStory.message" class="message-textarea"></textarea>
+      <input type="text" placeholder="Posted By" [(ngModel)]="newStory.postedBy" class="form-input">     
+      <p *ngIf="newStory.address"><b>Selected Location:</b> {{ newStory.address }}</p>
+      <div class="form-buttons">
+        <button class="btn-action" (click)="isEditMode ? updateStory() : createStory()">
+          {{ isEditMode ? 'Update Story' : 'Add Story' }}
+        </button>
+        <button class="btn-action" (click)="clearSearchEditor()">Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Google Map -->
+      <google-map
+        height="300px"
+        width="100%"
+        [center]="mapCenter"
+        [zoom]="mapZoom"
+        (mapClick)="placeMarker($event)">
+        <map-marker *ngIf="markerPosition" [position]="markerPosition"></map-marker>
+      </google-map>
+</div>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">

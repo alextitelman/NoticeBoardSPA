@@ -1,0 +1,19 @@
+{
+  "Version": 1,
+  "Hash": "RqzHok46UEP2URW6f+FTImgRE9sXePN/kZDvIQFQX2I=",
+  "Source": "NoticeBoardApi",
+  "BasePath": "_content/NoticeBoardApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "NoticeBoardApi\\wwwroot",
+      "Source": "NoticeBoardApi",
+      "ContentRoot": "C:\\Users\\Alex\\Notice Board SPA\\NoticeBoardApi\\wwwroot\\",
+      "BasePath": "_content/NoticeBoardApi",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": []
+}

@@ -1,0 +1,6 @@
+C:\Users\Alex\Notice Board SPA\NoticeBoardApi\obj\Debug\netcoreapp2.1\NoticeBoardApi.csprojAssemblyReference.cache
+C:\Users\Alex\Notice Board SPA\NoticeBoardApi\obj\Debug\netcoreapp2.1\NoticeBoardApi.csproj.CoreCompileInputs.cache
+C:\Users\Alex\Notice Board SPA\NoticeBoardApi\obj\Debug\netcoreapp2.1\NoticeBoardApi.RazorAssemblyInfo.cache
+C:\Users\Alex\Notice Board SPA\NoticeBoardApi\obj\Debug\netcoreapp2.1\NoticeBoardApi.RazorAssemblyInfo.cs
+C:\Users\Alex\Notice Board SPA\NoticeBoardApi\obj\Debug\netcoreapp2.1\NoticeBoardApi.AssemblyInfoInputs.cache
+C:\Users\Alex\Notice Board SPA\NoticeBoardApi\obj\Debug\netcoreapp2.1\NoticeBoardApi.AssemblyInfo.cs
